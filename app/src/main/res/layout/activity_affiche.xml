@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6FC"
+    android:padding="16dp"
+    tools:context=".Affiche">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/tv_affi_affichage"
+        style="@style/st_titre1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📋 Liste des Contacts"
+        android:textAlignment="center"
+        android:textColor="#1A237E"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:paddingTop="24dp"
+        android:paddingBottom="16dp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="60dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:background="#3F51B5"
+        android:alpha="0.8"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Search Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@android:color/white"
+        android:elevation="4dp"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:layout_marginBottom="12dp"
+        android:layout_marginHorizontal="8dp"
+        android:clipToOutline="true"
+        android:layout_marginTop="4dp"
+        android:radius="12dp">
+
+        <SearchView
+            android:id="@+id/SV_recherche_affichage"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:queryHint="Rechercher un contact..."
+            android:iconifiedByDefault="false"
+            android:background="@android:color/transparent" />
+    </LinearLayout>
+
+    <!-- Contact List -->
+    <ListView
+        android:id="@+id/LV_liste_affichage"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"
+        android:background="@android:color/white"
+        android:elevation="2dp"
+        android:padding="4dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="10dp"
+        android:layout_marginHorizontal="4dp"
+        android:clipToPadding="false" />
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Truecaller App © 2025"
+        android:textColor="#9FA8DA"
+        android:textSize="12sp"
+        android:layout_gravity="center_horizontal"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp" />
+
+</LinearLayout>
